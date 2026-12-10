@@ -8,7 +8,7 @@ require (
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/deckarep/golang-set/v2 v2.9.0
-	github.com/gammazero/deque v1.2.3
+	github.com/gammazero/deque v1.2.4
 	golang.org/x/net v0.63.0
 )
 
